@@ -1,892 +1,239 @@
 <!DOCTYPE html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sanjay Enterprises - लोहे एवं हार्डवेयर का भरोसेमंद ठिकाना। पाइप, रॉड, फ्लैट, एंगल, प्रोफाइल पतरा और अन्य सामान।">
-
-<title>Sanjay Enterprises | Iron & Hardware</title>
-
-<style>
-:root {
-  --navy: #101d35;
-  --navy2: #1b3154;
-  --gold: #d7a84b;
-  --light: #f6f5f1;
-  --white: #ffffff;
-  --text: #202b3d;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  line-height: 1.6;
-}
-
-a {
-  text-decoration: none;
-}
-
-/* TOP BAR */
-
-.topbar {
-  background: #091326;
-  color: white;
-  padding: 9px 6%;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  font-size: 13px;
-}
-
-/* HEADER */
-
-header {
-  background: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 3px 15px #00000010;
-}
-
-.navbar {
-  max-width: 1200px;
-  margin: auto;
-  padding: 15px 22px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--navy);
-  font-size: 19px;
-  font-weight: bold;
-}
-
-.logo-icon {
-  width: 45px;
-  height: 45px;
-  background: var(--navy);
-  color: var(--gold);
-  border: 2px solid var(--gold);
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  font-size: 20px;
-}
-
-.logo small {
-  display: block;
-  font-size: 10px;
-  letter-spacing: 2px;
-  color: #777;
-}
-
-nav {
-  display: flex;
-  gap: 25px;
-}
-
-nav a {
-  color: var(--navy);
-  font-size: 14px;
-  font-weight: bold;
-}
-
-nav a:hover {
-  color: #b78327;
-}
-
-.menu-btn {
-  display: none;
-  font-size: 26px;
-  background: none;
-  border: none;
-  cursor: pointer;
-}
-
-/* BUTTONS */
-
-.btn {
-  display: inline-block;
-  padding: 12px 22px;
-  border-radius: 7px;
-  font-weight: bold;
-  transition: .3s;
-}
-
-.btn-gold {
-  background: var(--gold);
-  color: var(--navy);
-}
-
-.btn-gold:hover {
-  background: #efc36d;
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  border: 1px solid white;
-  color: white;
-}
-
-.btn-outline:hover {
-  background: white;
-  color: var(--navy);
-}
-
-/* HERO SECTION */
-
-.hero {
-  background:
-  linear-gradient(110deg, #0b172d, #1c355a);
-  color: white;
-  padding: 85px 6%;
-}
-
-.hero-inner {
-  max-width: 1200px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 2px;
-  font-size: 13px;
-  font-weight: bold;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 5vw, 60px);
-  line-height: 1.15;
-  margin: 18px 0;
-}
-
-.hero h1 span {
-  color: var(--gold);
-}
-
-.hero p {
-  color: #d5ddeb;
-  font-size: 17px;
-  margin-bottom: 28px;
-  max-width: 550px;
-}
-
-.hero-buttons {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-/* HERO DESIGN */
-
-.hero-box {
-  min-height: 320px;
-  border: 1px solid #d7a84b70;
-  border-radius: 20px;
-  padding: 30px;
-  background: #ffffff12;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.hero-box h2 {
-  font-size: 30px;
-  color: var(--gold);
-}
-
-.hero-box p {
-  font-size: 14px;
-}
-
-.steel-design {
-  display: flex;
-  align-items: end;
-  gap: 12px;
-  height: 140px;
-}
-
-.steel-design div {
-  flex: 1;
-  background: linear-gradient(90deg,#65758a,#e2e6eb,#78879a);
-  border: 2px solid #d5dce5;
-  box-shadow: 7px 7px 0 #00000040;
-}
-
-.steel-design div:nth-child(1) {height: 80px;}
-.steel-design div:nth-child(2) {height: 125px;}
-.steel-design div:nth-child(3) {height: 95px;}
-.steel-design div:nth-child(4) {height: 115px;}
-
-/* TRUST BAR */
-
-.trust {
-  background: var(--gold);
-  padding: 22px;
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  text-align: center;
-  gap: 15px;
-}
-
-.trust strong {
-  display: block;
-  font-size: 18px;
-}
-
-/* GENERAL SECTION */
-
-section {
-  padding: 75px 6%;
-}
-
-.container {
-  max-width: 1200px;
-  margin: auto;
-}
-
-.section-title {
-  text-align: center;
-  margin-bottom: 40px;
-}
-
-.section-title h2 {
-  color: var(--navy);
-  font-size: 36px;
-  margin: 10px 0;
-}
-
-.section-title p {
-  color: #777;
-}
-
-/* PRODUCTS */
-
-.products {
-  background: var(--light);
-}
-
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 22px;
-}
-
-.product-card {
-  background: white;
-  padding: 25px;
-  border-radius: 14px;
-  border: 1px solid #eee;
-  transition: .3s;
-}
-
-.product-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px #00000012;
-}
-
-.product-icon {
-  width: 50px;
-  height: 50px;
-  background: #f7edda;
-  color: #a8761f;
-  border-radius: 12px;
-  display: grid;
-  place-items: center;
-  font-size: 25px;
-  margin-bottom: 15px;
-}
-
-.product-card h3 {
-  color: var(--navy);
-  margin-bottom: 8px;
-}
-
-.product-card p {
-  color: #777;
-  font-size: 14px;
-}
-
-/* ABOUT */
-
-.about-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: center;
-}
-
-.about-grid h2 {
-  color: var(--navy);
-  font-size: 36px;
-  line-height: 1.25;
-  margin: 12px 0;
-}
-
-.about-grid p {
-  color: #687386;
-}
-
-.about-box {
-  background: var(--navy);
-  color: white;
-  border-radius: 18px;
-  padding: 40px;
-}
-
-.about-box h3 {
-  font-size: 27px;
-  color: var(--gold);
-  margin-bottom: 15px;
-}
-
-.about-box p {
-  color: #d5ddeb;
-  margin-bottom: 25px;
-}
-
-.checks {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 15px;
-  margin-top: 25px;
-  font-weight: bold;
-}
-
-.checks div::before {
-  content: "✓ ";
-  color: #b78327;
-}
-
-/* GALLERY */
-
-.gallery {
-  background: var(--light);
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 18px;
-}
-
-.gallery-card {
-  min-height: 200px;
-  border-radius: 15px;
-  display: flex;
-  align-items: end;
-  padding: 25px;
-  color: white;
-  font-size: 20px;
-  font-weight: bold;
-  background: linear-gradient(135deg,#243d60,#0d1729);
-}
-
-.gallery-card:nth-child(2) {
-  background: linear-gradient(135deg,#9a7540,#352a1c);
-}
-
-.gallery-card:nth-child(3) {
-  background: linear-gradient(135deg,#627184,#202d3e);
-}
-
-/* CONTACT */
-
-.contact {
-  background: var(--navy);
-  color: white;
-}
-
-.contact .section-title h2 {
-  color: white;
-}
-
-.contact .section-title p {
-  color: #d5ddeb;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 25px;
-}
-
-.contact-info,
-.contact-form {
-  background: #ffffff0b;
-  border: 1px solid #ffffff25;
-  border-radius: 15px;
-  padding: 30px;
-}
-
-.contact-info h3 {
-  font-size: 25px;
-  margin-bottom: 20px;
-}
-
-.info {
-  margin: 20px 0;
-  color: #d5ddeb;
-}
-
-.info strong {
-  display: block;
-  color: var(--gold);
-}
-
-.contact-form {
-  display: grid;
-  gap: 14px;
-}
-
-.contact-form input,
-.contact-form textarea {
-  width: 100%;
-  padding: 14px;
-  border: none;
-  border-radius: 7px;
-  font-size: 15px;
-}
-
-.contact-form textarea {
-  height: 110px;
-  resize: vertical;
-}
-
-.contact-form button {
-  border: none;
-  cursor: pointer;
-  font-size: 15px;
-}
-
-/* FOOTER */
-
-footer {
-  background: #091326;
-  color: #aeb9c9;
-  text-align: center;
-  padding: 25px;
-}
-
-footer strong {
-  color: white;
-}
-
-/* MOBILE */
-
-@media(max-width:850px) {
-
-  .menu-btn {
-    display: block;
-  }
-
-  nav {
-    display: none;
-    position: absolute;
-    top: 75px;
-    left: 0;
-    right: 0;
-    background: white;
-    padding: 20px;
-    flex-direction: column;
-    gap: 18px;
-  }
-
-  nav.active {
-    display: flex;
-  }
-
-  .hero-inner,
-  .about-grid,
-  .contact-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .product-grid {
-    grid-template-columns: repeat(2,1fr);
-  }
-
-  .gallery-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-}
-
-@media(max-width:550px) {
-
-  .topbar {
-    justify-content: center;
-    text-align: center;
-  }
-
-  .hero {
-    padding: 55px 6%;
-  }
-
-  .hero h1 {
-    font-size: 39px;
-  }
-
-  .product-grid,
-  .gallery-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .trust {
-    grid-template-columns: 1fr;
-  }
-
-  .checks {
-    grid-template-columns: 1fr;
-  }
-
-  section {
-    padding: 55px 6%;
-  }
-
-  .section-title h2 {
-    font-size: 29px;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sanjay Enterprises, Deideeh Buzurg (Deoki Jot), Chilma Bazar - लोहे, स्टील और हार्डवेयर सामग्री का भरोसेमंद ठिकाना।">
+  <meta name="theme-color" content="#101d35">
+  <title>Sanjay Enterprises | Iron, Steel & Hardware</title>
+  <style>
+    :root{--navy:#101d35;--navy2:#1c3558;--gold:#d8ad5b;--cream:#f6f4ef;--ink:#202b3d;--muted:#667085;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:86px}
+    body{font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);line-height:1.65;background:#fff}
+    a{text-decoration:none;color:inherit}
+    img{display:block;width:100%;object-fit:cover}
+    .wrap{width:min(1180px,92%);margin:auto}
+    .topline{background:#091326;color:#e8edf5;font-size:13px;padding:8px 4%}
+    .topline .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topline a{color:var(--gold);font-weight:700}
+    header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 5px 24px #101d3512}
+    .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:900;letter-spacing:.4px}
+    .brand-mark{width:48px;height:48px;border-radius:12px;background:var(--navy);border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:20px}
+    .brand small{display:block;color:#788195;font-size:10px;letter-spacing:2px}
+    nav{display:flex;gap:25px;align-items:center}
+    nav a{font-size:14px;font-weight:700;color:var(--navy)}
+    nav a:hover{color:#a77726}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:8px;font-weight:800;transition:.2s}
+    .nav-cta,.gold{background:var(--gold);color:var(--navy)}
+    .btn:hover,.nav-cta:hover{transform:translateY(-2px);filter:brightness(1.06)}
+    .menu{display:none;background:none;border:0;font-size:27px;color:var(--navy);cursor:pointer}
+    .hero{position:relative;isolation:isolate;min-height:590px;display:flex;align-items:center;color:white;background:#101d35 url("images/shop-front.jpg") center 45%/cover no-repeat}
+    .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,17,34,.94) 0%,rgba(7,17,34,.78) 48%,rgba(7,17,34,.22) 100%);z-index:-1}
+    .hero-content{padding:90px 0;max-width:700px}
+    .tag{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:2.5px;text-transform:uppercase}
+    h1{font-size:clamp(38px,5.5vw,65px);line-height:1.13;margin:17px 0}
+    h1 span{color:var(--gold)}
+    .hero p{font-size:18px;color:#e2e8f0;max-width:620px;margin-bottom:28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .outline{border:1px solid #ffffffb5;color:white}
+    .trust{background:var(--gold);color:var(--navy);padding:20px 0}
+    .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;text-align:center}
+    .trust strong{display:block;font-size:17px}
+    .trust span{font-size:13px}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    .section-head h2{font-size:clamp(28px,4vw,40px);color:var(--navy);line-height:1.2;margin:9px 0}
+    .section-head p{color:var(--muted)}
+    .products{background:var(--cream)}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .product{background:white;border:1px solid #e8e5df;border-radius:15px;overflow:hidden;box-shadow:0 7px 24px #101d3509;transition:.25s}
+    .product:hover{transform:translateY(-5px);box-shadow:0 16px 34px #101d3518}
+    .product img{height:220px;transition:transform .35s}
+    .product:hover img{transform:scale(1.035)}
+    .product-body{padding:20px}
+    .product h3{color:var(--navy);font-size:20px;margin-bottom:5px}
+    .product p{font-size:14px;color:var(--muted);min-height:48px}
+    .product-link{display:inline-block;margin-top:12px;color:#96691e;font-size:14px;font-weight:800}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}
+    .about-photo{height:390px;border-radius:18px;overflow:hidden;box-shadow:18px 18px 0 #f0e5d0}
+    .about-photo img{height:100%}
+    .about-copy h2{font-size:clamp(29px,4vw,40px);line-height:1.2;color:var(--navy);margin:12px 0 16px}
+    .about-copy p{color:var(--muted)}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px;font-weight:700;font-size:14px}
+    .checks span:before{content:"✓";color:#a77726;font-weight:900;margin-right:8px}
+    .gallery{background:var(--cream)}
+    .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .gallery-item{height:240px;position:relative;border-radius:14px;overflow:hidden;background:var(--navy)}
+    .gallery-item img{height:100%;transition:transform .35s}
+    .gallery-item:hover img{transform:scale(1.06)}
+    .gallery-item:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#071326d9)}
+    .gallery-item strong{position:absolute;z-index:1;bottom:15px;left:17px;color:white;font-size:17px}
+    .contact{background:var(--navy);color:white}
+    .contact .section-head h2{color:white}
+    .contact .section-head p{color:#cbd5e1}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px}
+    .panel{background:#ffffff0b;border:1px solid #ffffff24;border-radius:16px;padding:30px}
+    .panel h3{font-size:24px;color:var(--gold);margin-bottom:16px}
+    .detail{margin:18px 0;color:#dce4ef}
+    .detail b{display:block;color:var(--gold);font-size:13px;letter-spacing:.5px}
+    .detail a:hover{text-decoration:underline}
+    .form{display:grid;gap:13px}
+    .form input,.form textarea{width:100%;padding:14px 15px;border:1px solid #d9dee7;border-radius:8px;font:inherit;background:white;color:var(--ink)}
+    .form textarea{min-height:125px;resize:vertical}
+    .form button{border:0;cursor:pointer;font:inherit}
+    .map-link{display:inline-block;margin-top:12px;color:var(--gold);font-weight:700}
+    footer{background:#091326;color:#aeb9c9;text-align:center;padding:24px 12px;font-size:13px}
+    footer b{color:white}
+    @media(max-width:850px){
+      .menu{display:block}
+      nav{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:22px 5%;box-shadow:0 12px 20px #0001;flex-direction:column;align-items:flex-start;gap:17px}
+      nav.open{display:flex}
+      .nav-cta{display:none}
+      .product-grid{grid-template-columns:repeat(2,1fr)}
+      .about-grid,.contact-grid{grid-template-columns:1fr}
+      .hero{min-height:550px;background-position:58% center}
+    }
+    @media(max-width:560px){
+      .topline .wrap{justify-content:center;text-align:center}
+      .hero{min-height:570px}
+      .hero-content{padding:75px 0}
+      .hero p{font-size:16px}
+      .trust-grid{grid-template-columns:1fr;gap:12px}
+      section{padding:60px 0}
+      .product-grid,.gallery-grid{grid-template-columns:1fr}
+      .product img{height:235px}
+      .gallery-item{height:250px}
+      .about-photo{height:280px}
+      .checks{grid-template-columns:1fr}
+      .panel{padding:23px}
+    }
+  </style>
 </head>
-
 <body>
-
-<div class="topbar">
-  <span>लोहे एवं हार्डवेयर सामग्री के विश्वसनीय सप्लायर</span>
-  <span>कॉल करें: <a href="tel:8874756100" style="color:white;">8874756100</a></span>
-</div>
-
-<header>
-<div class="navbar">
-
-<a href="#home" class="logo">
-  <div class="logo-icon">SE</div>
-  <div>
-    SANJAY ENTERPRISES
-    <small>IRON • STEEL • HARDWARE</small>
-  </div>
-</a>
-
-<button class="menu-btn" onclick="toggleMenu()">☰</button>
-
-<nav id="navigation">
-  <a href="#home">होम</a>
-  <a href="#products">प्रोडक्ट्स</a>
-  <a href="#about">हमारे बारे में</a>
-  <a href="#gallery">गैलरी</a>
-  <a href="#contact">संपर्क</a>
-</nav>
-
-</div>
-</header>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-<div class="hero-inner">
-
-<div>
-  <div class="eyebrow">QUALITY MATERIALS • TRUSTED SERVICE</div>
-
-  <h1>
-    मजबूत निर्माण की
-    <span>शुरुआत सही</span>
-    सामग्री से।
-  </h1>
-
-  <p>
-    Sanjay Enterprises पर पाइप, रॉड, एंगल, फ्लैट,
-    प्रोफाइल पतरा और अन्य लोहे एवं हार्डवेयर सामग्री
-    के लिए संपर्क करें।
-  </p>
-
-  <div class="hero-buttons">
-    <a href="#products" class="btn btn-gold">प्रोडक्ट देखें</a>
-
-    <a href="https://wa.me/918874756100"
-       target="_blank" class="btn btn-outline">
-       WhatsApp संपर्क ↗
-    </a>
-  </div>
-</div>
-
-<div class="hero-box">
-  <div>
-    <div class="eyebrow">SANJAY ENTERPRISES</div>
-    <h2>Built on Strength.</h2>
-    <p>Iron • Steel • Hardware Solutions</p>
+  <div class="topline">
+    <div class="wrap">
+      <span>लोहे, स्टील एवं हार्डवेयर सामग्री के लिए आपका भरोसेमंद प्रतिष्ठान</span>
+      <span>कॉल / WhatsApp: <a href="tel:8874756100">8874756100</a></span>
+    </div>
   </div>
 
-  <div class="steel-design">
-    <div></div>
-    <div></div>
-    <div></div>
-    <div></div>
-  </div>
-</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Sanjay Enterprises home">
+        <span class="brand-mark">SE</span>
+        <span>SANJAY ENTERPRISES<small>IRON • STEEL • HARDWARE</small></span>
+      </a>
+      <button class="menu" aria-label="मेन्यू खोलें" onclick="toggleMenu()">☰</button>
+      <nav id="navigation">
+        <a href="#home">होम</a><a href="#products">प्रोडक्ट्स</a><a href="#about">हमारे बारे में</a>
+        <a href="#gallery">गैलरी</a><a href="#contact">संपर्क</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/918874756100" target="_blank" rel="noopener">WhatsApp करें ↗</a>
+    </div>
+  </header>
 
-</div>
-</section>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="tag">Quality Materials • Trusted Service</div>
+          <h1>मजबूत निर्माण की <span>सही शुरुआत</span> सही सामग्री से।</h1>
+          <p>Sanjay Enterprises पर पाइप, रॉड, एंगल, फ्लैट, प्रोफाइल पतरा और रोजमर्रा के हार्डवेयर सामान के लिए संपर्क करें।</p>
+          <div class="actions">
+            <a class="btn gold" href="#products">हमारे प्रोडक्ट देखें</a>
+            <a class="btn outline" href="https://wa.me/918874756100" target="_blank" rel="noopener">WhatsApp पर पूछें ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<!-- TRUST -->
+    <div class="trust">
+      <div class="wrap trust-grid">
+        <div><strong>भरोसेमंद सेवा</strong><span>ग्राहक की जरूरत हमारी प्राथमिकता</span></div>
+        <div><strong>विविध प्रोडक्ट रेंज</strong><span>निर्माण और हार्डवेयर के लिए</span></div>
+        <div><strong>सीधा संपर्क</strong><span>रेट और उपलब्धता की आसान जानकारी</span></div>
+      </div>
+    </div>
 
-<div class="trust">
-  <div>
-    <strong>भरोसेमंद सेवा</strong>
-    <span>हर ऑर्डर में प्राथमिकता</span>
-  </div>
+    <section class="products" id="products">
+      <div class="wrap">
+        <div class="section-head"><div class="tag">Our Products</div><h2>हमारे प्रोडक्ट्स</h2><p>दुकान में उपलब्ध सामग्री की जानकारी और रेट के लिए सीधे WhatsApp करें।</p></div>
+        <div class="product-grid">
+          <article class="product"><img src="images/steel-pipes.jpg" alt="गोल और चौकोर लोहे के पाइप" loading="lazy"><div class="product-body"><h3>MS / GI पाइप</h3><p>गोल, चौकोर और विभिन्न साइज के पाइप।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20MS%2FGI%20pipe%20ka%20rate%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+          <article class="product"><img src="images/rods-flats.jpg" alt="लोहे की रॉड और फ्लैट" loading="lazy"><div class="product-body"><h3>रॉड एवं फ्लैट</h3><p>फैब्रिकेशन और निर्माण कार्य के लिए लोहे की सामग्री।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20rod%20aur%20flat%20ka%20rate%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+          <article class="product"><img src="images/square-pipes.jpg" alt="चौकोर और गोल स्टील पाइप का स्टॉक" loading="lazy"><div class="product-body"><h3>स्क्वायर / राउंड पाइप</h3><p>अलग-अलग माप और जरूरतों के लिए पाइप सेक्शन।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20square%20aur%20round%20pipe%20ki%20details%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+          <article class="product"><img src="images/pipe-stock.jpg" alt="दुकान में रखा पाइप स्टॉक" loading="lazy"><div class="product-body"><h3>स्टील एवं स्ट्रक्चरल सेक्शन</h3><p>विभिन्न स्ट्रक्चरल कार्यों के लिए मेटल सेक्शन।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20structural%20section%20ki%20availability%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+          <article class="product"><img src="images/hardware-items.jpg" alt="नट बोल्ट, कील, जाली और हार्डवेयर सामान" loading="lazy"><div class="product-body"><h3>हार्डवेयर सामान</h3><p>नट-बोल्ट, कील, जाली, औजार और अन्य उपयोगी सामान।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20hardware%20saman%20ka%20rate%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+          <article class="product"><img src="images/shop-front.jpg" alt="Sanjay Enterprises दुकान" loading="lazy"><div class="product-body"><h3>प्रोफाइल पतरा एवं अन्य सामग्री</h3><p>रूफिंग और निर्माण से जुड़ी सामग्री की जानकारी लें।</p><a class="product-link" href="https://wa.me/918874756100?text=Namaste%2C%20profile%20patra%20ki%20details%20batayein" target="_blank" rel="noopener">रेट पूछें →</a></div></article>
+        </div>
+      </div>
+    </section>
 
-  <div>
-    <strong>विविध प्रोडक्ट रेंज</strong>
-    <span>निर्माण की जरूरतों के लिए</span>
-  </div>
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-photo"><img src="images/shop-front.jpg" alt="Sanjay Enterprises की वास्तविक दुकान" loading="lazy"></div>
+        <div class="about-copy">
+          <div class="tag">About Sanjay Enterprises</div>
+          <h2>आपके निर्माण कार्य के लिए सामग्री और सहयोग।</h2>
+          <p>Sanjay Enterprises, Deideeh Buzurg (Deoki Jot), Chilma Bazar में लोहे, स्टील और हार्डवेयर सामग्री के लिए संपर्क करें। किसी सामान का साइज, उपलब्धता और ताजा कीमत जानने के लिए हमें कॉल या WhatsApp करें।</p>
+          <div class="checks"><span>विभिन्न प्रकार के पाइप</span><span>रॉड एवं फ्लैट</span><span>हार्डवेयर सामग्री</span><span>सीधी पूछताछ</span></div>
+          <div style="margin-top:25px"><a class="btn gold" href="tel:8874756100">अभी कॉल करें</a></div>
+        </div>
+      </div>
+    </section>
 
-  <div>
-    <strong>सीधा संपर्क</strong>
-    <span>आसान पूछताछ और सहायता</span>
-  </div>
-</div>
+    <section class="gallery" id="gallery">
+      <div class="wrap">
+        <div class="section-head"><div class="tag">Shop Gallery</div><h2>हमारी दुकान और प्रोडक्ट गैलरी</h2><p>यहां Sanjay Enterprises की वास्तविक दुकान और उपलब्ध सामान की तस्वीरें देखें।</p></div>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="images/shop-front.jpg" alt="Sanjay Enterprises दुकान का फ्रंट" loading="lazy"><strong>हमारी दुकान</strong></div>
+          <div class="gallery-item"><img src="images/steel-pipes.jpg" alt="गोल और चौकोर पाइप" loading="lazy"><strong>MS / GI पाइप</strong></div>
+          <div class="gallery-item"><img src="images/hardware-items.jpg" alt="हार्डवेयर सामान" loading="lazy"><strong>हार्डवेयर रेंज</strong></div>
+          <div class="gallery-item"><img src="images/rods-flats.jpg" alt="रॉड और फ्लैट" loading="lazy"><strong>रॉड एवं फ्लैट</strong></div>
+          <div class="gallery-item"><img src="images/square-pipes.jpg" alt="स्क्वायर पाइप" loading="lazy"><strong>स्क्वायर पाइप</strong></div>
+          <div class="gallery-item"><img src="images/pipe-stock.jpg" alt="पाइप स्टॉक" loading="lazy"><strong>स्टील स्टॉक</strong></div>
+        </div>
+      </div>
+    </section>
 
-<!-- PRODUCTS -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head"><div class="tag">Get In Touch</div><h2>हमसे संपर्क करें</h2><p>प्रोडक्ट, रेट या ऑर्डर से जुड़ी जानकारी के लिए संदेश भेजें।</p></div>
+        <div class="contact-grid">
+          <div class="panel">
+            <h3>Sanjay Enterprises</h3>
+            <div class="detail"><b>फोन / WHATSAPP</b><a href="tel:8874756100">8874756100</a></div>
+            <div class="detail"><b>व्यवसाय</b>Iron • Steel • Hardware</div>
+            <div class="detail"><b>दुकान का पता</b>Deideeh Buzurg (Deoki Jot),<br>Ram Janki Marg, Chilma Bazar,<br>Uttar Pradesh – 272301</div>
+            <a class="btn gold" href="https://wa.me/918874756100" target="_blank" rel="noopener">WhatsApp पर संपर्क करें ↗</a>
+            <br><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Deideeh+Buzurg+Deoki+Jot+Ram+Janki+Marg+Chilma+Bazar+272301" target="_blank" rel="noopener">Google Maps पर पता खोजें →</a>
+          </div>
+          <form class="panel form" onsubmit="sendWhatsApp(event)">
+            <input id="customerName" type="text" placeholder="आपका नाम" required>
+            <input id="customerPhone" type="tel" placeholder="मोबाइल नंबर">
+            <textarea id="customerMessage" placeholder="आपको किस सामान की जरूरत है? मात्रा / साइज भी लिख सकते हैं।" required></textarea>
+            <button class="btn gold" type="submit">WhatsApp पर पूछताछ भेजें ↗</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<section class="products" id="products">
-<div class="container">
-
-<div class="section-title">
-  <div class="eyebrow">OUR PRODUCTS</div>
-  <h2>हमारे प्रोडक्ट्स</h2>
-  <p>निर्माण और हार्डवेयर से जुड़ी आपकी जरूरतों के लिए सामग्री।</p>
-</div>
-
-<div class="product-grid">
-
-<div class="product-card">
-  <div class="product-icon">▤</div>
-  <h3>MS / GI पाइप</h3>
-  <p>अलग-अलग उपयोग और जरूरतों के लिए पाइप।</p>
-</div>
-
-<div class="product-card">
-  <div class="product-icon">▥</div>
-  <h3>सरिया एवं रॉड</h3>
-  <p>निर्माण और फैब्रिकेशन के लिए रॉड सामग्री।</p>
-</div>
-
-<div class="product-card">
-  <div class="product-icon">▰</div>
-  <h3>एंगल एवं फ्लैट</h3>
-  <p>स्ट्रक्चर और मेटल वर्क के लिए सेक्शन।</p>
-</div>
-
-<div class="product-card">
-  <div class="product-icon">▧</div>
-  <h3>प्रोफाइल पतरा</h3>
-  <p>रूफिंग और अन्य निर्माण जरूरतों के लिए।</p>
-</div>
-
-<div class="product-card">
-  <div class="product-icon">⌂</div>
-  <h3>ट्रस एवं डोर</h3>
-  <p>निर्माण और स्ट्रक्चरल कार्य से जुड़ी सामग्री।</p>
-</div>
-
-<div class="product-card">
-  <div class="product-icon">⚒</div>
-  <h3>हार्डवेयर सामान</h3>
-  <p>नट-बोल्ट, जाली, औजार और अन्य सामान।</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- ABOUT -->
-
-<section id="about">
-<div class="container about-grid">
-
-<div>
-  <div class="eyebrow">WHY SANJAY ENTERPRISES</div>
-
-  <h2>
-    आपके काम के लिए सही सामग्री और भरोसेमंद सहयोग।
-  </h2>
-
-  <p>
-    हमारा उद्देश्य ग्राहकों को उनकी जरूरत के अनुसार
-    लोहे, स्टील और हार्डवेयर सामग्री की जानकारी और
-    सहायता देना है। किसी भी प्रोडक्ट की उपलब्धता,
-    कीमत और ऑर्डर के लिए हमसे संपर्क करें।
-  </p>
-
-  <div class="checks">
-    <div>ग्राहक-केंद्रित सेवा</div>
-    <div>प्रोडक्ट की विविधता</div>
-    <div>आसान पूछताछ</div>
-    <div>WhatsApp संपर्क</div>
-  </div>
-</div>
-
-<div class="about-box">
-  <h3>आपका अगला प्रोजेक्ट, हमारी सामग्री के साथ।</h3>
-
-  <p>
-    छोटे या बड़े निर्माण कार्य के लिए अपनी जरूरत बताएं।
-    हमारी टीम से प्रोडक्ट और कीमत की जानकारी प्राप्त करें।
-  </p>
-
-  <a href="tel:8874756100" class="btn btn-gold">
-    अभी कॉल करें
-  </a>
-</div>
-
-</div>
-</section>
-
-<!-- GALLERY -->
-
-<section class="gallery" id="gallery">
-<div class="container">
-
-<div class="section-title">
-  <div class="eyebrow">OUR WORK & RANGE</div>
-  <h2>प्रोडक्ट रेंज की झलक</h2>
-  <p>यहां दुकान और वास्तविक प्रोडक्ट की तस्वीरें जोड़ी जा सकती हैं।</p>
-</div>
-
-<div class="gallery-grid">
-  <div class="gallery-card">Steel & Structural Materials</div>
-  <div class="gallery-card">Roofing Sheets</div>
-  <div class="gallery-card">Hardware Range</div>
-</div>
-
-</div>
-</section>
-
-<!-- CONTACT -->
-
-<section class="contact" id="contact">
-<div class="container">
-
-<div class="section-title">
-  <div class="eyebrow">GET IN TOUCH</div>
-  <h2>अपनी जरूरत बताएं</h2>
-  <p>प्रोडक्ट, रेट या ऑर्डर से जुड़ी जानकारी के लिए संपर्क करें।</p>
-</div>
-
-<div class="contact-grid">
-
-<div class="contact-info">
-  <h3>Sanjay Enterprises</h3>
-
-  <div class="info">
-    <strong>फोन / WhatsApp</strong>
-    <a href="tel:8874756100" style="color:white;">
-      8874756100
-    </a>
-  </div>
-
-  <div class="info">
-    <strong>व्यवसाय</strong>
-    Iron • Steel • Hardware
-  </div>
-
-  <div class="info">
-    <strong>पता</strong>
-    यहां अपनी दुकान का पूरा पता लिखें।
-  </div>
-
-  <a href="https://wa.me/918874756100"
-     target="_blank" class="btn btn-gold">
-     WhatsApp पर संपर्क करें ↗
-  </a>
-</div>
-
-<form class="contact-form" onsubmit="sendWhatsApp(event)">
-
-  <input type="text" id="name"
-         placeholder="आपका नाम" required>
-
-  <input type="tel" id="phone"
-         placeholder="मोबाइल नंबर">
-
-  <textarea id="message"
-            placeholder="आपको किस सामान की जरूरत है?"
-            required></textarea>
-
-  <button type="submit" class="btn btn-gold">
-    WhatsApp पर पूछताछ भेजें ↗
-  </button>
-
-</form>
-
-</div>
-</div>
-</section>
-
-<footer>
-  © <span id="year"></span>
-  <strong>Sanjay Enterprises</strong>
-  · All Rights Reserved
-</footer>
-
-<script>
-
-function toggleMenu() {
-  document.getElementById("navigation").classList.toggle("active");
-}
-
-document.querySelectorAll("#navigation a").forEach(link => {
-  link.addEventListener("click", () => {
-    document.getElementById("navigation").classList.remove("active");
-  });
-});
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-function sendWhatsApp(event) {
-
-  event.preventDefault();
-
-  const name = document.getElementById("name").value;
-  const phone = document.getElementById("phone").value;
-  const message = document.getElementById("message").value;
-
-  const text =
-    "नमस्ते Sanjay Enterprises,%0A" +
-    "नाम: " + encodeURIComponent(name) + "%0A" +
-    "मोबाइल: " + encodeURIComponent(phone) + "%0A" +
-    "जरूरत: " + encodeURIComponent(message);
-
-  window.open(
-    "https://wa.me/918874756100?text=" + text,
-    "_blank"
-  );
-}
-
-</script>
-
+  <footer>© <span id="year"></span> <b>Sanjay Enterprises</b> · All Rights Reserved</footer>
+  <script>
+    function toggleMenu(){document.getElementById('navigation').classList.toggle('open')}
+    document.querySelectorAll('#navigation a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navigation').classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    function sendWhatsApp(e){
+      e.preventDefault();
+      const name=document.getElementById('customerName').value.trim();
+      const phone=document.getElementById('customerPhone').value.trim();
+      const message=document.getElementById('customerMessage').value.trim();
+      const text=`नमस्ते Sanjay Enterprises,\nनाम: ${name}\nमोबाइल: ${phone || 'नहीं दिया'}\nजरूरत: ${message}`;
+      window.open('https://wa.me/918874756100?text='+encodeURIComponent(text),'_blank','noopener');
+    }
+  </script>
 </body>
 </html>

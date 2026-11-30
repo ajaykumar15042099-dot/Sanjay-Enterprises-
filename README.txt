@@ -1,7 +1,15 @@
-Sanjay Enterprises website
+SANJAY ENTERPRISES WEBSITE
 
-Open index.html in a browser to preview the site.
-The site is mobile-friendly and includes the supplied shop photos.
+Files:
+- index.html
+- images/ (your uploaded shop and product photos)
 
-Before publishing, add your shop phone/WhatsApp number and full address to index.html.
-To publish for free, you can upload this folder to a static hosting provider (e.g. GitHub Pages or Netlify).
+Preview:
+Open index.html in Chrome. Keep the images folder beside index.html.
+
+Publish:
+Upload the complete sanjay_enterprises_website folder contents to your hosting provider.
+Do not upload index.html alone; the images folder is required for photos to appear.
+
+WhatsApp number configured: 8874756100
+Address configured: Deideeh Buzurg (Deoki Jot), Ram Janki Marg, Chilma Bazar, Uttar Pradesh - 272301
